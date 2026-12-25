@@ -59,7 +59,7 @@ describe("against the second rule book", () => {
       for (let g = 0; g < 30; g += 1) {
         const random = seeded(g * 7 + k + 1);
         let s: GameState = newGame(engine, id);
-        const ref = new Referee({ classic: "rnbqkbnr", even: "r.bqkbnr", bold: "rnb.kbnr" }[id]);
+        const ref = new Referee({ classic: "rnbqkbnr", even: "r.bqkb.r", bold: "rnb.kbnr" }[id]);
         while (s.status.phase === "playing" && s.ply < 200) {
           const moves = engine.legalMoves(s);
           expect(moves.map((m) => m.id).sort()).toEqual(ref.moves());

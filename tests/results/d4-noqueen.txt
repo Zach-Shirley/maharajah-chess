@@ -1,0 +1,1 @@
+{"army":"rnb1kbnr/pppppppp","a":"hard","b":"hard","depth":"4","games":14,"why":{"threefold-repetition":7,"army":5,"maharajah":2},"moves":[21,37,47],"armyLeft":15}

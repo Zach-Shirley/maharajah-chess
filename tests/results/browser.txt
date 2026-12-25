@@ -1,0 +1,29 @@
+ok home: nothing wider than the screen 
+ok rules: nothing wider than the screen 
+ok setup: nothing wider than the screen 
+ok classic has the full army 
+ok queen and knight squares 22
+ok game: nothing wider than the screen 
+ok undo 
+ok a reload keeps the game and the army 
+ok buttons are big enough to tap Return home|Turn sound on
+ok keyboard: arrows and Enter move 
+ok hint The army to move Hint: knight b8 to c6.
+ok home: nothing wider than the screen 
+ok rules: nothing wider than the screen 
+ok setup: nothing wider than the screen 
+ok classic has the full army 
+ok queen and knight squares 22
+ok game: nothing wider than the screen 
+ok undo 
+ok a reload keeps the game and the army 
+ok buttons are big enough to tap 
+ok hint The Maharajah to move Hint: Maharajah f3 to e2.
+all good
+ok sideways: nothing wider than the screen 
+all good
+ok Easy, playing the Army: a whole game 28 turns, slowest reply 786 ms | You lose Checkmate. The Maharajah wins 29 moves 0 hints The army lost 8 The Maharajah on b7 attacks the king on a5. All 4 squares it could reach are attacked, and nothing can take the attacker or block it. Play again Main menu Review game View board
+ok Medium, playing the Maharajah: a whole game 49 turns, slowest reply 891 ms | You lose Checkmate. The army wins 49 moves 0 hints The army lost 0 The bishop on c4 attacks the Maharajah on d3. All 24 squares it could reach are attacked, and it has nobody to help it. Play again Main menu Review game View board
+ok Hard, playing the Army: a whole game 37 turns, slowest reply 1168 ms | You lose Checkmate. The Maharajah wins 38 moves 0 hints The army lost 7 The Maharajah on d6 attacks the king on e8. All 2 squares it could reach are attacked, and nothing can take the attacker or block it. Play again Main menu Review game View board
+ok Expert, playing the Maharajah: a whole game 12 turns, slowest reply 3155 ms | You lose Checkmate. The army wins 12 moves 0 hints The army lost 1 The queen on a6 attacks the Maharajah on a7. All 10 squares it could reach are attacked, and it has nobody to help it. Play again Main menu Review game View board
+all good

@@ -15,11 +15,11 @@ One piece that moves like a queen or a knight, alone against an army. A traditio
 
 The classic game isn't. A published plan wins for the army whatever the Maharajah does, and `npm test` checks it by trying every reply at every step. So there are three armies to choose from:
 
-| Army | Starts without | Favours |
+| Army | Between Medium-depth computer players | Looking one move deeper |
 | --- | --- | --- |
-| Classic | nothing | the army |
-| Even match | one knight | neither, between computer players |
-| No queen | its queen | the Maharajah |
+| Classic, all 16 pieces | favours the army | favours the army |
+| No knights | close to level | favours the army |
+| No queen | favours the Maharajah | close, with many draws |
 
 STATUS.md has the measurements.
 
@@ -32,7 +32,7 @@ npm test
 npm run build
 ```
 
-`npm run arena -- r1bqkbnr/pppppppp 24 medium medium 3` plays the computer against itself with any army.
+`npm run arena -- r1bqkb1r/pppppppp 24 medium medium 3` plays the computer against itself with any army.
 
 ## How it's made
 

@@ -21,7 +21,7 @@ await page.reload();
 const title = await page.locator("h1").textContent();
 await page.getByRole("button", { name: /Play a Bot/ }).click();
 await page.getByRole("button", { name: "Start game" }).click();
-await page.click("[data-square=e2]");
+await page.click("[data-square=e1]");
 await page.click("[data-square=e4]");
 await page.waitForFunction(() => document.querySelectorAll(".move-part").length >= 2, null, { timeout: 15000 });
 const moves = await page.locator(".move-part").allTextContents();

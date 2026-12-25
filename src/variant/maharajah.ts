@@ -16,13 +16,13 @@ export const findMaharajah = (state: GameState): Square | null => {
 };
 export const countArmy = (state: Pick<GameState, "board">) => state.board.flat().filter((piece) => piece?.player === "black").length;
 
-// The army's line-up. `tilt` is what computer games showed (RESULTS in STATUS.md).
+// The army's line-up. STATUS.md has the results behind each line.
 export type SetupId = "classic" | "even" | "bold";
 export type MahaExtra = { setup: SetupId };
 export const SETUPS: Record<SetupId, { name: string; line: string; fen: string; start: number }> = {
-  classic: { name: "Classic", line: "The traditional game: a full army. It favours the army.", fen: "rnbqkbnr/pppppppp/8/8/8/8/8/4K3 w kq - 0 1", start: 16 },
-  even: { name: "Even match", line: "The army starts without one knight. Closest to fair.", fen: "r1bqkbnr/pppppppp/8/8/8/8/8/4K3 w kq - 0 1", start: 15 },
-  bold: { name: "No queen", line: "The army starts without its queen. It favours the Maharajah.", fen: "rnb1kbnr/pppppppp/8/8/8/8/8/4K3 w kq - 0 1", start: 15 }
+  classic: { name: "Classic", line: "The traditional full army. It has the advantage.", fen: "rnbqkbnr/pppppppp/8/8/8/8/8/4K3 w kq - 0 1", start: 16 },
+  even: { name: "No knights", line: "Fairest for casual players.", fen: "r1bqkb1r/pppppppp/8/8/8/8/8/4K3 w kq - 0 1", start: 14 },
+  bold: { name: "No queen", line: "Fairest for strong players. Easier for the Maharajah.", fen: "rnb1kbnr/pppppppp/8/8/8/8/8/4K3 w kq - 0 1", start: 15 }
 };
 export const newGame = (engine: Engine, setup: SetupId = "even"): GameState<MahaExtra> => {
   const state = engine.fromFen(SETUPS[setup].fen);
@@ -47,7 +47,7 @@ export const maharajahChess = defineVariant<MahaExtra>({
     { title: "The Maharajah", text: "It moves like a queen or like a knight, whichever you choose each turn. It has no other pieces, and it moves first." },
     { title: "Check and winning", text: "The Maharajah wins by checkmating the king. The army wins by checkmating the Maharajah, so it can't step onto an attacked square, take a guarded piece or ignore a check." },
     { title: "The army", text: "Ordinary chess pieces, castling included. Its pawns never promote: a pawn that reaches the far side stays there as a pawn." },
-    { title: "Is it fair?", text: "Not in the classic game: an army that plays perfectly always wins. Even match takes one knight from the army, which came out close to level between computer players." },
+    { title: "Is it fair?", text: "Not with the full army: if it plays perfectly, it always wins. So you can leave out its knights, which is about level for casual players, or its queen, which is closer to level for strong ones. The better both sides play, the more the army gains." },
     { title: "Playing the Maharajah", text: "Take loose pieces early, and look for checks that also hit something else. Leave before the exits close." },
     { title: "Playing the army", text: "Keep every piece guarded by another and take squares away a few at a time. Watch for knight jumps." },
     { title: "Draws", text: "No legal move while not in check, the same position three times, or fifty moves each without a capture or pawn move." }

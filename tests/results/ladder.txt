@@ -1,0 +1,2 @@
+{"army":"r1bqkb1r/pppppppp","a":"medium","b":"easy","depth":"level","games":20,"why":{"maharajah":20},"moves":[4,12,41],"armyLeft":10}
+{"army":"r1bqkb1r/pppppppp","a":"easy","b":"medium","depth":"level","games":20,"why":{"army":13,"maharajah":4,"threefold-repetition":3},"moves":[25,38,64],"armyLeft":13}
