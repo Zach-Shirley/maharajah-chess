@@ -2,6 +2,8 @@
 
 One piece that moves like a queen or a knight, alone against an army. A traditional game played in India in the 1800s, also called *The Maharajah and the Sepoys*.
 
+**[Play it in your browser](https://zach-shirley.github.io/maharajah-chess/)**. It works on phones and offline after the first visit.
+
 ![The Maharajah against the full army](docs/desk.jpg)
 
 ## Rules
@@ -22,6 +24,10 @@ The classic game isn't. A published plan wins for the army whatever the Maharaja
 | No queen | favours the Maharajah | army ahead, with many draws |
 
 STATUS.md has the measurements.
+
+## Status
+
+Finished and playable, December 2026: five computer levels, or two players on one screen. Tested by scripts with mouse, touch and keyboard in Chrome. Not tested on a real phone, in Safari, or by a person playing the levels. STATUS.md has the measurements and known limits.
 
 ## Run it
 
@@ -45,6 +51,6 @@ npm run build
 
 Rules: [Wikipedia, "Maharajah and the Sepoys"](https://en.wikipedia.org/wiki/Maharajah_and_the_Sepoys) for the movement, no promotion and the winning plan, and [uchess.com](https://www.uchess.com/chess-variant/maharajah) for castling and draws.
 
-Built by Claude (Anthropic) agents for Zach Shirley, who chose the game and set the requirements. The chess engine, interface and the army's piece models come from the Foundry chess kit. Fonts: Inter and Unbounded (SIL Open Font License). Icons: Lucide (ISC).
+Built by Claude (Anthropic) agents for Zach Shirley, who chose the game and set the requirements. The chess engine, interface and the army's piece models come from the Foundry chess kit. Fonts: Inter and Unbounded (SIL Open Font License, copies in `public/licenses`). Icons: Lucide (ISC).
 
 All rights reserved; source is public to read.

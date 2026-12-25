@@ -1,6 +1,6 @@
 # Maharajah Chess: status
 
-Checked 2026-12-24. Finished and playable. Local only, not published.
+Checked 2026-12-24. Finished and playable. Live at https://zach-shirley.github.io/maharajah-chess/.
 
 **Play:** `npm run build`, then `npm run preview`, or `npm run dev`.
 
