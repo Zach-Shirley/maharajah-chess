@@ -1,0 +1,1 @@
+{"url":"http://127.0.0.1:4174/","scope":"http://127.0.0.1:4174/","manifest":"http://127.0.0.1:4174/manifest.webmanifest","offlineTitle":"Maharajah Chess","offlineMoves":["Me4","d6"],"pathAfterStart":"/bot","errors":[]}

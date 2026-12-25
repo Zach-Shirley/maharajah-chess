@@ -21,7 +21,7 @@ type HomeDialog = "rules" | "bots" | "local" | null;
 
 export function HomePage({ onStartLocal, onStartBot, onContinue }: HomePageProps) {
   const [dialog, setDialog] = useState<HomeDialog>(null);
-  const [botLevel, setBotLevel] = useState<BotLevel>("medium");
+  const [botLevel, setBotLevel] = useState<BotLevel>("casual");
   const [botColor, setBotColor] = useState<ColorChoice>("white");
   const [setup, setSetup] = useState<SetupId>("even");
   const { variant } = engine;

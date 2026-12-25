@@ -90,7 +90,7 @@ describe("the classic game favours the army", () => {
 
 describe("computer and panel", () => {
   it("every level plays legal, savable games as either side", () => {
-    for (const level of ["easy", "medium", "hard", "expert"] as const) {
+    for (const level of ["easy", "casual", "medium", "hard", "expert"] as const) {
       const random = seeded(5);
       let s: GameState = newGame(engine, "even");
       while (s.status.phase === "playing" && s.ply < 50) {

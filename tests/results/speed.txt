@@ -1,0 +1,5 @@
+easy replies 228 median ms 0 slowest ms 31
+casual replies 57 median ms 31 slowest ms 47
+medium replies 43 median ms 110 slowest ms 250
+hard replies 56 median ms 250 slowest ms 578
+expert replies 40 median ms 2953 slowest ms 3172

@@ -1,0 +1,4 @@
+{"army":"rnb1kbnr/pppppppp","a":"hard","b":"medium","depth":"clock","games":10,"why":{"maharajah":6,"threefold-repetition":4},"moves":[3,29,41],"armyLeft":11}
+{"army":"rnb1kbnr/pppppppp","a":"medium","b":"hard","depth":"clock","games":10,"why":{"army":7,"maharajah":2,"threefold-repetition":1},"moves":[3,40,58],"armyLeft":14}
+{"army":"rnb1kbnr/pppppppp","a":"expert","b":"hard","depth":"clock","games":10,"why":{"maharajah":2,"army":6,"threefold-repetition":2},"moves":[2,33,45],"armyLeft":14}
+{"army":"rnb1kbnr/pppppppp","a":"hard","b":"expert","depth":"clock","games":10,"why":{"maharajah":2,"army":6,"threefold-repetition":2},"moves":[2,33,40],"armyLeft":14}
