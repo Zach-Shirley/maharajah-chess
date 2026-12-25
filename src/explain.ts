@@ -1,10 +1,11 @@
 // Says in plain words why a finished game ended.
 import { pieceLabel } from "./variant/maharajah";
-import { squareName, type Engine, type GameState, type Square } from "./engine";
+import { opponentOf, playerName, squareName, type Engine, type GameState, type Player, type Square } from "./engine";
 
 const list = (items: string[]) => (items.length < 2 ? items.join("") : `${items.slice(0, -1).join(", ")} and ${items.at(-1)}`);
 
-export function explainEnd(engine: Engine, state: GameState): string {
+// `you` is the reader's own side against a bot or online, or null when both sides share the screen.
+export function explainEnd(engine: Engine, state: GameState, you: Player | null = null): string {
   const { status } = state;
   if (status.phase === "playing") return "";
   const loser = state.currentPlayer;
@@ -30,7 +31,13 @@ export function explainEnd(engine: Engine, state: GameState): string {
   if (status.reason === "threefold-repetition") return "The same position came up three times with the same player to move, so the game is a draw.";
   if (status.reason === "fifty-move") return "Fifty moves each went by without a capture or a pawn move, so the game is a draw.";
   if (status.reason === "insufficient-material") return "Neither side has enough pieces left to force checkmate.";
-  if (status.reason === "resignation") return "The other side gave up. The game could still have been played on.";
+  if (status.phase === "won" && status.reason === "resignation") {
+    // Either side can resign at any time, so go by who won, not by whose turn it is.
+    const quitter = opponentOf(status.winner);
+    const who = you === quitter ? "You" : playerName(quitter);
+    const wins = you === status.winner ? "you win" : `${playerName(status.winner).toLowerCase().replace("maharajah", "Maharajah")} wins`;
+    return `${who} resigned, so ${wins}.`;
+  }
   return "";
 }
 

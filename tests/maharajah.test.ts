@@ -107,3 +107,22 @@ describe("computer and panel", () => {
     expect(safeSquares(engine.apply(s, "e1e4"), engine.std)).toBeGreaterThan(5);
   });
 });
+
+describe("the end card after a resignation", () => {
+  const start = newGame(engine, "even");
+  const later = engine.apply(start, engine.legalMoves(start)[0].id);
+  // Whoever's turn it is, it names the side that resigned.
+  for (const [turn, state] of [["White", start], ["Black", later]] as const) {
+    it(`on ${turn}'s turn`, () => {
+      const white = engine.resign(state, "white"), black = engine.resign(state, "black");
+      // Two players on one device.
+      expect(explainEnd(engine, white, null)).toBe("The Maharajah resigned, so the army wins.");
+      expect(explainEnd(engine, black, null)).toBe("The army resigned, so the Maharajah wins.");
+      // Against a bot or online, from each side.
+      expect(explainEnd(engine, white, "white")).toBe("You resigned, so the army wins.");
+      expect(explainEnd(engine, white, "black")).toBe("The Maharajah resigned, so you win.");
+      expect(explainEnd(engine, black, "black")).toBe("You resigned, so the Maharajah wins.");
+      expect(explainEnd(engine, black, "white")).toBe("The army resigned, so you win.");
+    });
+  }
+});

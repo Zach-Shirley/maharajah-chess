@@ -39,6 +39,11 @@ try {
     await g.page.getByRole("button", { name: /Hint/ }).click(); await g.page.waitForFunction(() => /Hint:/.test(document.querySelector(".turn-status").innerText)); check("hint", true, (await g.page.locator(".turn-status").innerText()).replace(/\s+/g, " "));
     await g.ctx.close();
   }
+  if (!only || only === "resign") for (const [mode, side] of [["bot", "Maharajah"], ["bot", "Army"], ["pass", "first"]]) {
+    const g = await open(390, 700, true); if (mode === "bot") await start(g, "Easy", side); else { await g.page.getByRole("button", { name: /Pass & Play/ }).tap(); const go = g.page.getByRole("button", { name: "Start game" }); if (await go.count()) await go.tap(); const ok = g.page.getByRole("button", { name: "Got it" }); if (await ok.count()) await ok.tap(); }
+    await g.page.waitForFunction(() => document.querySelector(".movable-square")); await g.page.getByRole("button", { name: "Resign", exact: true }).first().tap(); await g.page.waitForTimeout(300); await g.page.locator(".modal-dialog [data-autofocus]").tap();
+    const why = await g.page.locator("[data-why]").innerText(); check(`resign, ${mode} ${side}`, mode === "bot" ? why.startsWith("You resigned") : /^The Maharajah resigned/.test(why), `${await g.page.locator(".modal-dialog h2").innerText()} | ${why}`); await g.page.waitForTimeout(300); await g.shot(`resign-${mode}-${side}`); await g.ctx.close();
+  }
   if (!only || only === "sideways") for (const [w, h] of [[812, 375], [667, 375]]) {
     const g = await open(w, h, true); await g.shot("home");
     const inView = (name) => g.page.getByRole("button", { name }).evaluate((e) => { const r = e.getBoundingClientRect(), y = Math.min(innerHeight - 1, r.bottom - 2); return r.top >= 0 && r.bottom <= innerHeight && e.contains(document.elementFromPoint(r.left + r.width / 2, y)); });
