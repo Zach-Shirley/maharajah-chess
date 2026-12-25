@@ -1,0 +1,7 @@
+{"army":"rnbqkbnr/pppppppp","a":"medium","b":"medium","depth":"3","games":16,"why":{"army":13,"maharajah":3},"moves":[15,25,43],"armyLeft":14}
+{"army":"rnb1kbnr/pppppppp","a":"medium","b":"medium","depth":"3","games":16,"why":{"maharajah":12,"army":2,"threefold-repetition":2},"moves":[5,32,47],"armyLeft":12}
+{"army":"1nbqkbn1/pppppppp","a":"medium","b":"medium","depth":"3","games":16,"why":{"threefold-repetition":5,"maharajah":10,"army":1},"moves":[22,36,65],"armyLeft":11}
+{"army":"1nb1kbn1/pppppppp","a":"medium","b":"medium","depth":"3","games":16,"why":{"maharajah":15,"threefold-repetition":1},"moves":[5,21,40],"armyLeft":8}
+{"army":"r3k2r/pppppppp","a":"medium","b":"medium","depth":"3","games":16,"why":{"maharajah":16},"moves":[4,11,25],"armyLeft":7}
+{"army":"2b1kb2/pppppppp","a":"medium","b":"medium","depth":"3","games":16,"why":{"maharajah":16},"moves":[3,8,26],"armyLeft":8}
+{"army":"rnbqkbnr/8","a":"medium","b":"medium","depth":"3","games":16,"why":{"army":4,"maharajah":8,"threefold-repetition":4},"moves":[3,22,34],"armyLeft":7}
