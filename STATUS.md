@@ -17,7 +17,7 @@ Checked 2026-12-24. Finished and playable. Live at https://zach-shirley.github.i
 - **Length:** usually 25 to 40 turns each.
 - **Levels:** each pair played both sides. No knights: Casual beat Easy 18 to 8 (2 draws), Medium beat Casual 21 to 3 (4 draws). No queen: Hard beat Medium 14 to 4 (6 draws), Expert beat Hard 11 to 5 (8 draws). Hard first played as well as Expert, so it now looks less far ahead.
 - **Speed:** at most 0.3 seconds of processor time a reply up to Medium, 0.6 on Hard and 3.2 on Expert (`tests/results/speed.txt`). While other programs were loading this PC, single replies took up to 4.7 seconds.
-- **Controls:** mouse, touch and keyboard on the built page at 1366 by 768, 390 by 700 and phone sideways. A full game at every level by touch, a reload mid-game, and play with the network off. Sound muted throughout.
+- **Controls:** mouse, touch and keyboard on the built page at 1366 by 768, 390 by 700, and sideways at 812 by 375 and 667 by 375. A full game at every level by touch, a reload mid-game, and play with the network off. Sound muted throughout.
 
 ## Not tested
 A real phone, Safari, the sounds by ear, and a person playing against the levels.
